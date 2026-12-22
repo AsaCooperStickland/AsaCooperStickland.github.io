@@ -54,8 +54,8 @@ h1{font-weight:400;font-style:italic;font-size:3.2rem;line-height:1;letter-spaci
 .links a{color:var(--acc);text-decoration:none} .links a:hover{text-decoration:underline}
 .e{margin-right:5px}
 ul.news{list-style:none}
-.pt{display:block;font-weight:500;font-size:1.18rem;line-height:1.3;color:var(--ink);text-decoration:none}
-.pt:hover{color:var(--acc)}
+.pt{display:block;font-weight:500;font-size:1.18rem;line-height:1.3;color:var(--ink);text-decoration-color:rgba(27,29,42,.28)}
+.pt:hover{color:var(--acc);text-decoration-color:var(--acc)}
 .pm{font-size:.88rem;color:var(--mute);margin-top:4px}
 .pm b{color:var(--ink);font-weight:600}
 .pd{font-size:.98rem;margin-top:6px}
@@ -86,7 +86,7 @@ footer .body{border-top:1px solid var(--rule);padding-top:20px}
 
 
 h2{font:italic 400 1.1rem/1.4 Newsreader,Georgia,serif;color:#666a7a}
-.pm,footer .meta{font:11px/1.55 Verdana,Tahoma,"DejaVu Sans",sans-serif;color:#6d7186;letter-spacing:.01em}
+.pm,footer .meta{font:12px/1.55 Verdana,Tahoma,"DejaVu Sans",sans-serif;color:#555a6b;letter-spacing:.01em}
 .pm b{font-weight:bold}
 ul.news li{position:relative;padding-left:20px}
 ul.news li::before{content:"";position:absolute;left:3px;top:.72em;width:5px;height:5px;border-radius:50%;background:#b5543a}
@@ -140,7 +140,7 @@ main.grid{padding-top:30px}
 <article class="paper">
   <a class="pt" href="https://arxiv.org/abs/2407.04108">Future events as backdoor triggers: Investigating temporal vulnerabilities in LLMs</a>
   <p class="pm">2024 &middot; Sara Price, Arjun Panickssery, Sam Bowman, <b>Asa Cooper Stickland</b></p>
-  <p class="pd">Language models can trigger backdoors only on future events (allowing them to only trigger during deployment).</p>
+  <p class="pd">Models can be given backdoors that trigger only on events after their training cutoff, so they don't appear in training but activate in deployment.</p>
 </article><a class="more" href="https://scholar.google.com/citations?user=Ljqy-RMAAAAJ&amp;hl=en">All my papers are on Google Scholar &rarr;</a></div>
 </main>
 <footer class="grid"><span></span><div class="body"><q>The coders casting these spells have no idea what will stumble through the portal … These are not naifs who believe their call can be heard only by angels. They believe they might summon demons.</q> &mdash; Ezra Klein<br><span class="meta">Last updated 19/12/2026</span></div></footer>
